@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" role="img" aria-labelledby="title desc">
+<title id="title">BMW Intelligence architecture</title>
+<desc id="desc">The browser exchanges data with the Python API. Python builds read-only queries for SQLite. Optional model calls pass through the cache and quota checks. A cache miss can reach Groq if budget remains.</desc>
+<defs>
+<marker id="tip" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#baa1ff"/></marker>
+<style>text{font-family:Arial,sans-serif;fill:#f5f2ff;font-size:21px;font-weight:bold}.sub{font-size:16px;font-weight:normal;fill:#d4cee5}.tag{font-size:14px;letter-spacing:2px;fill:#bca3ff}.box{fill:#1d1b2f;stroke:#48405e;stroke-width:1.5}.arrow{stroke:#baa1ff;stroke-width:2;fill:none;marker-end:url(#tip);marker-start:url(#tip)}</style>
+</defs>
+<rect width="920" height="470" rx="20" fill="#100f1c"/>
+<g transform="translate(42 29) skewX(-22)"><path fill="#74cfff" d="M0 0h7v20H0z"/><path fill="#9277ff" d="M10 0h7v20h-7z"/><path fill="#e292ff" d="M20 0h7v20h-7z"/></g>
+<text class="tag" x="81" y="45">BMW INTELLIGENCE / REQUEST FLOW</text>
+<g text-anchor="middle">
+<rect class="box" x="32" y="80" width="230" height="118" rx="14"/>
+<text x="147" y="120">Browser</text><text class="sub" x="147" y="149">Explorer · Ask AI</text><text class="sub" x="147" y="172">Charts and tables</text>
+<rect x="333" y="80" width="254" height="118" rx="14" fill="#30254d" stroke="#b699ff" stroke-width="2"/>
+<text x="460" y="120">Python API</text><text class="sub" x="460" y="149">Parse and validate</text><text class="sub" x="460" y="172">Build SQL and summaries</text>
+<rect class="box" x="658" y="80" width="230" height="118" rx="14"/>
+<text x="773" y="120" style="fill:#70e2bf">SQLite</text><text class="sub" x="773" y="149">Read-only inventory</text><text class="sub" x="773" y="172">10,781 listings</text>
+<path class="arrow" d="M266 139H329M591 139H654"/>
+<path class="arrow" stroke-dasharray="6 5" d="M460 202V304"/>
+<text class="sub" x="536" y="257">Optional AI</text>
+<rect class="box" x="282" y="308" width="293" height="125" rx="14"/>
+<text x="428" y="349">Cache and quotas</text><text class="sub" x="428" y="379">Hosted · Upstash Redis</text><text class="sub" x="428" y="404">Local · SQLite</text>
+<path class="arrow" stroke-dasharray="6 5" d="M579 370H691"/>
+<text class="sub" x="635" y="337">Allowed</text><text class="sub" x="635" y="356">cache miss</text>
+<rect class="box" x="695" y="308" width="193" height="125" rx="14"/>
+<text x="791" y="349">Groq</text><text class="sub" x="791" y="379">Query plan or</text><text class="sub" x="791" y="404">insight</text>
+</g>
+<text class="tag" x="36" y="355">DIRECT SQL</text><text class="sub" x="36" y="382">Filters and presets</text><text class="sub" x="36" y="405">skip the AI path.</text>
+</svg>

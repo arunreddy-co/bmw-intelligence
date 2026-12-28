@@ -1,6 +1,8 @@
 # BMW Intelligence
 
-Local preview of 10,781 historical UK listings. Independent project.
+[Live dashboard](https://bmw-intelligence-preview.vercel.app) | [Project overview](../README.md)
+
+This directory contains the deployed application. Use it as the working directory for the commands below.
 
 ## Run locally
 
@@ -30,8 +32,8 @@ Use this standalone directory as the Vercel root with framework Other, static ou
 - UPSTASH_REDIS_REST_TOKEN (read/write)
 - RATE_LIMIT_SECRET (private, high-entropy random value stable across instances)
 
-Use a separate preview store for integration tests. Confirm /api/stats returns 10781, /api/query can use live and cached inference, and /bmw.db, /.env and /server.py are inaccessible. Check the edge rules, real shared counters and production mobile performance before public release. No linked Vercel project or cloud secrets are included.
+Preview and Production currently share Redis. Use a separate test store for integration tests that change counters. Confirm /api/stats returns 10781, /api/query can use live and cached inference, and /bmw.db, /.env and /server.py are inaccessible. Check the edge rules, real shared counters and production mobile performance after each deployment. No linked Vercel project or cloud secrets are included.
 
 ## Data
 
-Aditya, [100,000 UK Used Car Data set](https://www.kaggle.com/datasets/adityadesai13/used-car-dataset-ford-and-mercedes). Kaggle metadata lists CC0 Public Domain. The local CSV was compared byte for byte against bmw.csv from the original Kaggle archive. SHA-256 7efa367e8c108a7da93490c44a35e4010b8db96c22f3bde5b609562638ea2d98. The source CSV is not required at runtime. MPG is shown as recorded, including the i3 value of 470.8. Historical asking prices are not sale prices.
+Aditya, [100,000 UK Used Car Data set](https://www.kaggle.com/datasets/adityadesai13/used-car-dataset-ford-and-mercedes). Kaggle metadata lists CC0 Public Domain. The source CSV used to build the snapshot was compared byte for byte against bmw.csv from the original Kaggle archive. SHA-256 7efa367e8c108a7da93490c44a35e4010b8db96c22f3bde5b609562638ea2d98. The source CSV is not required at runtime. MPG is shown as recorded, including the i3 value of 470.8. Historical asking prices are not sale prices.

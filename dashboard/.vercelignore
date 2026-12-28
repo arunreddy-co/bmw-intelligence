@@ -1,0 +1,9 @@
+.env*
+__pycache__/
+*.pyc
+.vercel/
+*.csv
+*.db-*
+*.log
+.runtime.sqlite*
+*.zip
